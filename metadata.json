@@ -1,0 +1,6 @@
+{
+  "name": "HiveQL vs RDBMS Benchmark",
+  "description": "Full-stack query performance benchmarking platform comparing Apache Hive (HiveQL on HDFS) against PostgreSQL (Traditional RDBMS) with dataset ingestion, live SQL/HiveQL execution, perf_counter timing, analytics charts, and PDF/CSV/Excel reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
